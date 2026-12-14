@@ -1,0 +1,29 @@
+{
+  "name": "AvCleaner",
+  "id": "com.mi-0698.avcleaner",
+  "url": "https://mi-0698.github.io/avcleaner/index.json",
+  "author": "mi00",
+  "packages": {
+    "com.mi-0698.avcleaner": {
+      "versions": {
+        "1.0.0": {
+          "name": "com.mi-0698.avcleaner",
+          "version": "1.0.0",
+          "displayName": "AvCleaner",
+          "description": "",
+          "unity": "2022.3",
+          "license": "MIT",
+          "author": {
+            "name": "mi00",
+            "url": "https://github.com/mi-0698"
+          },
+          "keywords": [],
+          "dependencies": {},
+          "vpmDependencies": {},
+          "url": "https://github.com/mi-0698/avcleaner/releases/download/v1.0.0/com.mi-0698.avcleaner-1.0.0.zip",
+          "zipSHA256": "f0d356fb3d3a825e27d56aec1b9dad24d71cd029158cb894eff4d5b9fdc6f7e3"
+        }
+      }
+    }
+  }
+}

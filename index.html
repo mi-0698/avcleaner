@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AvCleaner - VPM Repository</title>
+  <style>
+    :root {
+      --bg: #0b1120;
+      --card: #111827;
+      --border: #1f2937;
+      --text: #e5e7eb;
+      --muted: #9ca3af;
+      --accent: #3b82f6;
+      --accent-hover: #2563eb;
+      --code-bg: #0f172a;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", "Yu Gothic UI", "Meiryo UI", sans-serif;
+      background: radial-gradient(circle at top, #172554 0%, var(--bg) 52%);
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+    .container { max-width: 920px; margin: 0 auto; padding: 40px 20px 64px; }
+    .hero {
+      background: rgba(17, 24, 39, 0.9);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 28px;
+      margin-bottom: 24px;
+    }
+    h1 { margin: 0 0 6px; font-size: 1.8rem; }
+    .author { color: var(--muted); margin: 0 0 18px; font-size: 0.95rem; }
+    .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 16px; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      padding: 10px 18px; border-radius: 8px; border: 1px solid transparent;
+      font-weight: 600; font-size: 0.95rem; text-decoration: none; cursor: pointer;
+    }
+    .btn.primary { background: var(--accent); color: #fff; }
+    .btn.primary:hover { background: var(--accent-hover); }
+    .btn.secondary { background: #1e293b; color: var(--text); border-color: #334155; }
+    .btn.secondary:hover { background: #334155; }
+    .url-box {
+      display: flex; align-items: center; gap: 10px;
+      background: var(--code-bg); border: 1px solid #334155; border-radius: 8px; padding: 10px 12px;
+      overflow-x: auto;
+    }
+    .url-box code { color: #93c5fd; font-size: 0.9rem; white-space: nowrap; }
+    .pkg-card {
+      background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+      padding: 20px 22px; margin-bottom: 16px;
+    }
+    .pkg-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; flex-wrap: wrap; }
+    .pkg-head h2 { margin: 0 0 4px; font-size: 1.25rem; }
+    .pkg-id { color: #93c5fd; font-size: 0.85rem; }
+    .badges { display: flex; gap: 6px; flex-wrap: wrap; }
+    .badge {
+      font-size: 0.78rem; padding: 3px 9px; border-radius: 999px;
+      background: #1f2937; color: #d1d5db; border: 1px solid #374151;
+    }
+    .badge.accent { background: #1d4ed8; border-color: #2563eb; color: #fff; font-weight: 600; }
+    .pkg-desc { color: #cbd5e1; margin: 12px 0; }
+    summary { cursor: pointer; color: var(--muted); font-size: 0.9rem; }
+    .ver-list { list-style: none; padding: 0; margin: 10px 0 0; }
+    .ver-list li {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 6px 0; border-top: 1px solid #1f2937;
+    }
+    .ver-tag { font-family: monospace; font-size: 0.92rem; }
+    .dl-link { color: #60a5fa; text-decoration: none; font-size: 0.88rem; }
+    .dl-link:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <section class="hero">
+      <h1>AvCleaner</h1>
+      <p class="author">Author: mi00</p>
+      <div class="actions">
+        <a class="btn primary" href="vcc://vpm/addRepo?url=https%3A%2F%2Fmi-0698.github.io%2Favcleaner%2Findex.json">VCCに追加 (Add to VCC)</a>
+        <button class="btn secondary" type="button" onclick="copyRepoUrl()">URLをコピー</button>
+        <a class="btn secondary" href="https://github.com/mi-0698/avcleaner" target="_blank" rel="noopener">GitHub リポジトリ</a>
+      </div>
+      <div class="url-box">
+        <code id="repo-url">https://mi-0698.github.io/avcleaner/index.json</code>
+      </div>
+    </section>
+    <section class="pkg-card">
+          <div class="pkg-head">
+            <div>
+              <h2>AvCleaner</h2>
+              <code class="pkg-id">com.mi-0698.avcleaner</code>
+            </div>
+            <div class="badges">
+              <span class="badge accent">v1.0.0</span>
+              <span class="badge">Unity 2022.3</span><span class="badge">MIT</span>
+            </div>
+          </div>
+          <p class="pkg-desc"></p>
+          <details open>
+            <summary>リリース一覧 (1)</summary>
+            <ul class="ver-list">
+              <li><span class="ver-tag">v1.0.0</span><a class="dl-link" href="https://github.com/mi-0698/avcleaner/releases/download/v1.0.0/com.mi-0698.avcleaner-1.0.0.zip">ZIP ダウンロード</a></li>
+            </ul>
+          </details>
+        </section>
+  </main>
+  <script>
+    function copyRepoUrl() {
+      const txt = document.getElementById('repo-url').textContent;
+      navigator.clipboard.writeText(txt).then(() => alert('VCC URL をコピーしました: ' + txt));
+    }
+  </script>
+</body>
+</html>
