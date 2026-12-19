@@ -1,8 +1,8 @@
 {
   "name": "com.mi-0698.avcleaner",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "displayName": "AvCleaner",
-  "description": "",
+  "description": "パラメーターに付随するアニメーションや、使用していないパラメーターを整理できます",
   "unity": "2022.3",
   "license": "MIT",
   "author": {

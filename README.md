@@ -1,6 +1,6 @@
 # AvCleaner
 
-Unity / VRChat tool package.
+パラメーターに付随するアニメーションや、使用していないパラメーターを整理できます
 
 ## Package Info
 - **Package Name**: `com.mi-0698.avcleaner`
