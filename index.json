@@ -22,6 +22,23 @@
           "vpmDependencies": {},
           "url": "https://github.com/mi-0698/avcleaner/releases/download/v1.0.0/com.mi-0698.avcleaner-1.0.0.zip",
           "zipSHA256": "f0d356fb3d3a825e27d56aec1b9dad24d71cd029158cb894eff4d5b9fdc6f7e3"
+        },
+        "1.0.1": {
+          "name": "com.mi-0698.avcleaner",
+          "version": "1.0.1",
+          "displayName": "AvCleaner",
+          "description": "パラメーターに付随するアニメーションや、使用していないパラメーターを整理できます",
+          "unity": "2022.3",
+          "license": "MIT",
+          "author": {
+            "name": "mi00",
+            "url": "https://github.com/mi-0698"
+          },
+          "keywords": [],
+          "dependencies": {},
+          "vpmDependencies": {},
+          "url": "https://github.com/mi-0698/avcleaner/releases/download/v1.0.1/com.mi-0698.avcleaner-1.0.1.zip",
+          "zipSHA256": "bacf6961671981fc7ef7e8d00f987c6a7f1788e0e836f059069d22db3a00935d"
         }
       }
     }
